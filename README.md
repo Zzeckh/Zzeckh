@@ -4,7 +4,7 @@
 
 ###
 
-I am a talented young developer possessing a unique blend of programming logic, design creativity, and a competitive spirit.
+I am a developer possessing a unique blend of programming logic, design creativity, and a competitive spirit.
 
 ###
 
